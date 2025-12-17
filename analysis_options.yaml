@@ -1,0 +1,9 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    require_trailing_commas: true
+    always_put_required_named_parameters_first: true
+    sort_constructors_first: true
+    avoid_print: false
